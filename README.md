@@ -23,7 +23,7 @@ Limited accessibility for non-technical users.
 
 This project explores how Generative AI can simplify data exploration while maintaining a structured and governed AWS data lake.
 
-Solution Architectures
+Solution Architecture
 
 The solution consists of two main layers:
 
